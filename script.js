@@ -137,7 +137,7 @@ function showMovies(list) {
         <h3>${m.title} (${m.year})</h3>
         <p>${m.genre} - ${m.desc}</p>
         <a href="details.html?id=${m.id}">Details</a>
-        <button onclick="addToMyList(${m.id})">+ My List</button>
+        <button onclick="addToMyList(${m.id})">+ My list</button>
 
       </div>
     `;
@@ -176,9 +176,9 @@ function addToMyList(id) {
   if (!list.includes(id)) {
     list.push(id);
     localStorage.setItem("leribeList", JSON.stringify(list));
-    alert("Added to My List!");
+    alert("Added to My list!");
   } else {
-    alert("Already in My List!");
+    alert("Already in My list!");
   }
 }
 
