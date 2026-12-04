@@ -172,7 +172,7 @@ if (movieDetails) {
 }
 
 function addToMyList(id) {
-  let list = JSON.parse(localStorage.getItem("leribeList"));
+  let list = JSON.parse(localStorage.getItem("leribeList")) || [];
   if (!list.includes(id)) {
     list.push(id);
     localStorage.setItem("leribeList", JSON.stringify(list));
@@ -183,7 +183,7 @@ function addToMyList(id) {
 }
 
 function removeFromMyList(id) {
-  let list = JSON.parse(localStorage.getItem("leribeList"));
+  let list = JSON.parse(localStorage.getItem("leribeList")) || [];
   list = list.filter(item => item !== id);
   localStorage.setItem("leribeList", JSON.stringify(list));
   location.reload();
