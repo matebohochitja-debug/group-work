@@ -191,7 +191,7 @@ function removeFromMyList(id) {
 
 const myMovies = document.getElementById("myMovies");
 if (myMovies) {
-  const savedIds = JSON.parse(localStorage.getItem("leribeList"));
+  const savedIds = JSON.parse(localStorage.getItem("leribeList")) || [];
   const saved = movies.filter(m => savedIds.includes(m.id));
 
   if (saved.length === 0) {
